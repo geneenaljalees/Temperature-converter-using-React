@@ -1,0 +1,29 @@
+.temp-form {
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 300px;
+  font-family: sans-serif;
+}
+
+.temp-form h1 {
+  font-size: 18px;
+  text-align: center;
+}
+
+.temp-form label {
+  display: block;
+}
+
+.temp-form input[type="number"] {
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.result {
+  display: block;
+  margin-top: 15px;
+  padding: 8px;
+  background: #f0f8ff;
+  text-align: start;
+  font-weight: bold;
+}
